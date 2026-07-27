@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        FoodExpress
+    </title>
+
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for(
+            'static',
+            filename='css/style.css'
+        ) }}"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+
+        <div class="logo">
+
+            🍔 FoodExpress
+
+        </div>
+
+
+        <nav>
+
+            <a href="/">
+                Home
+            </a>
+
+
+            <a href="/auth/login">
+                Login
+            </a>
+
+
+            <a href="/auth/register">
+                Register
+            </a>
+
+
+            <a href="/cart">
+                🛒 Cart
+            </a>
+
+
+            <a href="/orders">
+                📦 My Orders
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section class="hero">
+
+
+        <div class="hero-content">
+
+
+            <h1>
+
+                Delicious food,
+
+                <span>
+                    delivered fast 🚀
+                </span>
+
+            </h1>
+
+
+            <p>
+
+                Order your favorite meals
+                from the best restaurants
+                near you.
+
+            </p>
+
+
+            <button
+                onclick="
+                    document
+                    .getElementById(
+                        'restaurants-section'
+                    )
+                    .scrollIntoView({
+                        behavior: 'smooth'
+                    })
+                "
+            >
+
+                Explore Restaurants
+
+            </button>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            🍕 🍔 🍟
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CATEGORIES
+    ========================== -->
+
+    <section class="categories">
+
+
+        <h2>
+
+            Explore Categories
+
+        </h2>
+
+
+        <div class="category-grid">
+
+
+            <div class="category-card">
+
+                🍕
+
+                <h3>
+                    Pizza
+                </h3>
+
+            </div>
+
+
+            <div class="category-card">
+
+                🍔
+
+                <h3>
+                    Burgers
+                </h3>
+
+            </div>
+
+
+            <div class="category-card">
+
+                🍜
+
+                <h3>
+                    Noodles
+                </h3>
+
+            </div>
+
+
+            <div class="category-card">
+
+                🍰
+
+                <h3>
+                    Desserts
+                </h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         RESTAURANTS SECTION
+    ========================== -->
+
+    <section
+        id="restaurants-section"
+        class="restaurants-section"
+    >
+
+
+        <h2>
+
+            Popular Restaurants
+
+        </h2>
+
+
+        <!-- SEARCH -->
+
+        <section class="search-section">
+
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search restaurants..."
+            >
+
+
+            <select
+                id="categoryFilter"
+            >
+
+                <option value="all">
+
+                    All Categories
+
+                </option>
+
+
+                <option value="pizza">
+
+                    Pizza
+
+                </option>
+
+
+                <option value="burger">
+
+                    Burgers
+
+                </option>
+
+
+                <option value="asian">
+
+                    Asian
+
+                </option>
+
+
+                <option value="desserts">
+
+                    Desserts
+
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <!-- RESTAURANTS FROM API -->
+
+        <div
+            id="restaurants-container"
+            class="restaurant-grid"
+        >
+
+            <p>
+
+                Loading restaurants...
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer
+        style="
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            background: white;
+        "
+    >
+
+        <p>
+
+            © 2026 FoodExpress.
+            All rights reserved.
+
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script
+        src="{{ url_for(
+            'static',
+            filename='js/home.js'
+        ) }}"
+    ></script>
+
+
+</body>
+
+</html>

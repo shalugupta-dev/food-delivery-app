@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Restaurant | FoodExpress
+    </title>
+
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for(
+            'static',
+            filename='css/style.css'
+        ) }}"
+    >
+
+</head>
+
+
+<body>
+
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            🍔 FoodExpress
+
+        </div>
+
+
+        <nav>
+
+            <a href="/">
+                Home
+            </a>
+
+
+            <a href="/cart">
+                🛒 Cart
+            </a>
+
+
+            <a href="/orders">
+                📦 My Orders
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <section
+            id="restaurant-container"
+        >
+
+            <h1>
+                Loading restaurant...
+            </h1>
+
+        </section>
+
+
+        <section>
+
+            <h2>
+                Menu
+            </h2>
+
+
+            <div
+                id="food-container"
+            >
+
+                Loading food...
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script
+        src="{{ url_for(
+            'static',
+            filename='js/restaurant.js'
+        ) }}"
+    ></script>
+
+
+</body>
+
+</html>

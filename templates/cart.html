@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+```
+<meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+    My Cart | FoodExpress
+</title>
+
+
+<link
+    rel="stylesheet"
+    href="{{ url_for(
+        'static',
+        filename='css/style.css'
+    ) }}"
+>
+```
+
+</head>
+
+<body>
+
+```
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        🍔 FoodExpress
+
+    </div>
+
+
+    <nav>
+
+        <a href="/">
+            Home
+        </a>
+
+
+        <a href="/auth/login">
+            Login
+        </a>
+
+
+        <a href="/auth/register">
+            Register
+        </a>
+
+
+        <a href="/cart">
+            🛒 Cart
+        </a>
+
+
+        <a href="/orders">
+            📦 My Orders
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- CART PAGE -->
+
+<main class="cart-page">
+
+
+    <div class="cart-header">
+
+        <h1>
+
+            🛒 Your Cart
+
+        </h1>
+
+
+        <p>
+
+            Review your items before placing your order.
+
+        </p>
+
+    </div>
+
+
+    <!-- CART ITEMS -->
+
+    <div
+        id="cart-container"
+        class="cart-container"
+    >
+
+        <div class="loading-cart">
+
+            Loading cart...
+
+        </div>
+
+    </div>
+
+
+    <!-- CART TOTAL -->
+
+    <div
+        id="cart-total"
+        class="cart-total"
+    >
+
+    </div>
+
+
+    <!-- CHECKOUT -->
+
+    <div
+        class="cart-actions"
+    >
+
+        <button
+            id="checkout-btn"
+            class="checkout-btn"
+        >
+
+            Proceed to Checkout
+
+        </button>
+
+    </div>
+
+
+</main>
+
+
+<script
+    src="{{ url_for(
+        'static',
+        filename='js/cart.js'
+    ) }}"
+></script>
+```
+
+</body>
+
+</html>
